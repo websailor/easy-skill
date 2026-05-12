@@ -6,7 +6,7 @@ WorkBuddy Skills 集合仓库，收录实用 AI Agent 技能包。
 
 | Skill | 说明 | 状态 |
 |-------|------|------|
-| [zhihu-collection-fetcher](./zhihu-collection-fetcher) | 知乎收藏夹全量抓取 → Obsidian 库 | ✅ 可用 |
+| [zhihu-topic-fetcher](./zhihu-topic-fetcher) | 知乎话题/收藏夹全量抓取 → Obsidian 库 | ✅ 可用 |
 
 ## 使用方法
 
