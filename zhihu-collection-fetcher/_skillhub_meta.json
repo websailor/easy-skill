@@ -1,0 +1,15 @@
+{
+  "slug": "zhihu-collection-fetcher",
+  "name": "知乎收藏夹抓取",
+  "description": "一句话抓取知乎收藏夹全量内容到 Obsidian 库。支持 API 列表分页、Playwright 正文渲染、图片本地化、断点续传。",
+  "version": "1.0.0",
+  "source": "local",
+  "author": "websailor",
+  "license": "MIT",
+  "homepage": "",
+  "repository": "",
+  "keywords": ["知乎", "收藏夹", "Obsidian", "抓取", "备份", "Playwright"],
+  "minWorkBuddyVersion": "1.0.0",
+  "dependencies": [],
+  "note": "发布到 SkillHub 时，请将 source 改为 SkillHub 分配的值，并填写 homepage/repository 字段"
+}
